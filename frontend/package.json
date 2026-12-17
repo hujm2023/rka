@@ -37,7 +37,7 @@
     "@vitejs/plugin-react": "6.1.2",
     "fake-indexeddb": "6.2.6",
     "typescript": "7.0.2",
-    "vite": "8.3.5",
+    "vite": "8.4.4",
     "vitest": "5.0.5"
   },
   "description": "Web frontend for the RKA software architecture exam study platform",
